@@ -1,4 +1,4 @@
-package dsaeasy01;
+package dsa.easy01;
 
 public class Pangram {
 

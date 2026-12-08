@@ -1,4 +1,4 @@
-package dsaeasy01;
+package dsa.easy01;
 
 import java.util.HashMap;
 import java.util.Map;

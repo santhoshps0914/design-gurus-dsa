@@ -1,4 +1,4 @@
-package dsaeasy01;
+package dsa.easy01;
 
 import java.util.Arrays;
 import java.util.HashSet;
